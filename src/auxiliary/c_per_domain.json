@@ -1,0 +1,22 @@
+{
+    "calories": 0.19842657626898189,
+    "amazon_price": 0.1857012929283007,
+    "book_release_year": 0.4688676378732065,
+    "car_manufacture_year": 0.3546575035940948,
+    "celeb_age": 0.32518960690859106,
+    "construction_years": 0.39892253489770624,
+    "country_size_ratio": 0.3056724531203221,
+    "distance_map": 0.26682007598319574,
+    "country_population": 0.30187937323720765,
+    "energy": 0.24440748114633912,
+    "historical_events": 0.6384077006535759,
+    "gdp": 0.30730400585054085,
+    "object_weight": 0.3092624804133052,
+    "painting_year": 0.41446583241833,
+    "prediction_oscars": 0.16602588216625538,
+    "retweets": 0.2569738122343131,
+    "prediction_business": 0.2009730600674858,
+    "movie_year": 0.42665646051431605,
+    "prediction_movie_rating": 0.37515351351520543,
+    "prediction_political": 0.2108736233953797
+}

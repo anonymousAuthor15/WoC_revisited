@@ -1,0 +1,22 @@
+{
+    "prediction_oscars": 1,
+    "amazon_price": 2,
+    "calories": 3,
+    "prediction_business": 4,
+    "prediction_political": 5,
+    "energy": 6,
+    "retweets": 7,
+    "distance_map": 8,
+    "country_population": 9,
+    "country_size_ratio": 10,
+    "gdp": 11,
+    "object_weight": 12,
+    "celeb_age": 13,
+    "car_manufacture_year": 14,
+    "prediction_movie_rating": 15,
+    "construction_years": 16,
+    "painting_year": 17,
+    "movie_year": 18,
+    "book_release_year": 19,
+    "historical_events": 20
+}
